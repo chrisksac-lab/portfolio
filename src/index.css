@@ -1,3 +1,7 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
   /* Colors */
   --bg-primary: #0a0a0c;
@@ -145,4 +149,19 @@ body {
 }
 .interactive-hover:active {
   transform: translateY(0);
+}
+
+@keyframes loader {
+  0% {
+    width: 0%;
+  }
+
+  50% {
+    width: 100%;
+  }
+
+  100% {
+    width: 0%;
+    transform: translateX(100%);
+  }
 }
