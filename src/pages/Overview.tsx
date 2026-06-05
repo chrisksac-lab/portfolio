@@ -1,5 +1,5 @@
 import { useEffect, useMemo } from 'react';
-import { useLocation, useNavigate, Link } from 'react-router-dom';
+import { useLocation, useNavigate } from 'react-router-dom';
 
 import quantumFsImg from '../assets/quantum_fs.png';
 import project2Img from '../assets/disease.jpg';
@@ -190,15 +190,15 @@ export default function Overview() {
     </div>
 
     {/* RIGHT IMAGE */}
-    <div className="relative hidden lg:flex justify-center items-end -mt-[30dvh]">
+    <div className="relative hidden lg:flex justify-center items-end mt-[-30dvh]">
 
   <div
     className="
       absolute
-      w-[700px]
-      h-[700px]
+      w-175
+      h-175
       rounded-full
-      bg-gradient-to-br
+      bg-linear-to-br
       from-teal-500/20
       to-blue-500/20
       blur-3xl
@@ -212,7 +212,7 @@ export default function Overview() {
       relative
       z-10
       w-full
-      max-w-[750px]
+      max-w-187.5
       max-h-[125dvh]
       object-contain
     "
@@ -242,7 +242,7 @@ export default function Overview() {
 
         <div className="grid gap-6 md:grid-cols-3">
 
-          <div className="rounded-xl border border-gray-100 hover:shadow-sm dark:border-white/10 bg-white/[0.02] p-8">
+          <div className="rounded-xl border border-gray-100 hover:shadow-sm dark:border-white/10 bg-white/2 p-8">
             <h3 className="mb-4 text-xl font-semibold text-teal-600 dark:text-teal-400">
               Frontend
             </h3>
@@ -264,7 +264,7 @@ export default function Overview() {
             </div>
           </div>
 
-          <div className="rounded-xl hover:shadow-sm border border-gray-100 dark:border-white/10 bg-white/[0.02] p-8">
+          <div className="rounded-xl hover:shadow-sm border border-gray-100 dark:border-white/10 bg-white/2 p-8">
             <h3 className="mb-4 text-xl font-semibold text-teal-600 dark:text-teal-400">
               Backend
             </h3>
@@ -286,7 +286,7 @@ export default function Overview() {
             </div>
           </div>
 
-          <div className="rounded-xl hover:shadow-sm border border-gray-100 dark:border-white/10 bg-white/[0.02] p-8">
+          <div className="rounded-xl hover:shadow-sm border border-gray-100 dark:border-white/10 bg-white/2 p-8">
             <h3 className="mb-4 text-xl font-semibold text-teal-600 dark:text-teal-400">
               Cloud
             </h3>

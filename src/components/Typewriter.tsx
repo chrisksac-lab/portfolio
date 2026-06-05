@@ -1,10 +1,16 @@
 import { useEffect, useState } from 'react';
 
+interface Typewriter {
+  text:string;
+  speed?:number;
+  className?: string;
+}
+
 export default function TypewriterText({
   text,
   speed = 30,
   className = '',
-}) {
+}:Typewriter) {
   const [displayText, setDisplayText] = useState('');
 
   useEffect(() => {

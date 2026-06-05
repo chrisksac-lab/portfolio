@@ -78,7 +78,7 @@ if (loading) {
 }
 
   return (
-    <div className="min-h-screen bg-white text-zinc-900 transition-colors duration-300 dark:bg-[#0a0a0c] dark:text-white">
+    <div className="min-h-screen bg-white text-zinc-900 transition-colors duration-300 overflow-hidden dark:bg-[#0a0a0c] dark:text-white">
       <main className="flex min-h-screen flex-col">
 
         {/* HEADER */}
